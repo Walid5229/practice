@@ -10,7 +10,7 @@ int main()
     if (name[0]>='0' && name [0]<='9')
     {
         cout<<"invalid  :variable name cant start with a number ";
-        return 0;
+        return 0; //here i am changing
 
 
     }
